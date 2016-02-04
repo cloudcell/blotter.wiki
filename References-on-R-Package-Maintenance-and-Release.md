@@ -23,8 +23,7 @@
 
 
 ### Workflow
-![build workflow sketch](https://usercontent.irccloud-cdn.com/file/lUvAsXc9/workflow-version1)
-
+[R package build process](http://plantuml.com:80/plantuml/png/ZP1DKiCm38NtEeKkm0MoO0CTw8AVIKkt7UEen4DifvBSSdnSyaUdOSh6riXFpz-JVBhG6ZOUVGpHrXmzeN8YWDnMPrrhWkAR40ESJhovnOV7xPCH9IxGHk-T2XYhxc2KfZU0iJpDhDaSd1Ge52f1YOaj2LGqCpYskXc0xkv_BgaX8rGWqpwHg61iAjmiojNovHbthg4pc5uEKpdHu81puN3EDNXS0md9l-UqSJUxbd-HN5fSHHas-q61ECko2Ntfa6T6cDhgHtQ_MDsLozVrl6gogw9Dde8QTJ7yjOGsIPsrt2SxEgqpnt74-1MZC_W6)
 ***
 
 _* Roadmap of maintaining R packages on GitHub based on #R-Finance ([@freenode](http://freenode.net/)) IRC community discussions_

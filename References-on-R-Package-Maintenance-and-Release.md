@@ -22,6 +22,9 @@
   * A bash script that runs roxygen and commits the result to a "release" github repo (or branch within the same repo) (check whether this is possible)
 
 
+### Workflow Sketch
+![build workflow sketch](https://usercontent.irccloud-cdn.com/file/lUvAsXc9/workflow-version1)
+
 ***
 
 _* Roadmap of maintaining R packages on GitHub based on #R-Finance ([@freenode](http://freenode.net/)) IRC community discussions_

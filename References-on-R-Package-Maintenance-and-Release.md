@@ -1,4 +1,4 @@
-### Roadmap
+### Roadmap*
 
 1. Creation of monotonically increasing commit numbers (to use the commit number as the tertiary digit group of the package number). Solutions must suit even branched git repos.  
 
@@ -19,3 +19,8 @@
 
   **Solution Options:**  
   * A bash script that runs roxygen and commits the result to a "release" github repo (or branch within the same repo) (check whether this is possible)
+
+
+***
+
+_* Roadmap of maintaining R packages on GitHub based on #R-Finance ([@freenode](http://freenode.net/)) IRC community discussions_

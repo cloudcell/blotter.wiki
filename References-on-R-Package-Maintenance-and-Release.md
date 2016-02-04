@@ -9,6 +9,7 @@
   * Transfer from SVN to Git: http://stackoverflow.com/questions/4120001/what-is-the-git-equivalent-for-revision-number  
   * Transfer from SVN to Git: "fake revision numbers" http://stackoverflow.com/a/10875137/2566284
   * OSGi advice (use date/time): http://stackoverflow.com/a/12113293/2566284
+  * Revision number of Git to sequential number: "Sequential numbers cannot be archived with the distributed architecture of Git." https://www.redmine.org/boards/2/topics/48426?r=48427
 
 2. Integration to Travis: to insert that commit number post-commit into the DESCRIPTION file (potentially using python).  
 
